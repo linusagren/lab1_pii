@@ -1,0 +1,12 @@
+[project]
+name = "lab1-pii"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "duckdb>=2.0.1",
+    "ipykernel>=7.4.0",
+    "pandas>=3.1.2",
+    "presidio>=2.2.366",
+]
