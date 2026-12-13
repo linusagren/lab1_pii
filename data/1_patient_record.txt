@@ -1,0 +1,14 @@
+PATIENT NOTE - CONFIDENTIAL
+
+Patient: Robert J. Hargrove
+DOB: 07/22/1968
+SSN: 078-05-1120
+MRN: 00482913
+Phone: 617-555-0188
+Address: 55 Beacon Street, Boston, MA 02108
+
+Visit date: January 9, 2026
+Dr. Emily Chen examined Mr. Hargrove for persistent chest pain.
+History of hypertension, prescribed Lisinopril 10mg.
+Insurance: BlueCross policy #BC-99120384.
+Follow-up scheduled with Dr. Chen at Massachusetts General Hospital.

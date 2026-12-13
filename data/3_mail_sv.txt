@@ -1,0 +1,15 @@
+text = """
+Kundärende #48213
+
+Hej! Mitt namn är Anna Lindqvist och jag bor på Storgatan 12, 411 38 Göteborg.
+Jag kontaktar er angående min faktura. Mitt personnummer är 850312-1234 och
+mitt telefonnummer är 070-123 45 67. Ni kan också nå mig via e-post på
+anna.lindqvist@gmail.com.
+
+Betalningen drogs från mitt kort 4111 1111 1111 1111 (giltigt t.o.m. 09/27)
+den 3 november, men jag har inte fått någon bekräftelse. Min kollega
+Erik Johansson, som arbetar på Volvo i Göteborg, rekommenderade er tjänst.
+
+Med vänlig hälsning,
+Anna Lindqvist
+"""
