@@ -1,6 +1,4 @@
-# O-strukturerad data
-
-- Hitta en annan metod för o-strukturerad data.
+# Unstructured Data
 
 ## 1_patient_record.txt
 
