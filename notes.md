@@ -1,10 +1,8 @@
-# Notes
-
-## O-strukturerad data
+# O-strukturerad data
 
 - Hitta en annan metod för o-strukturerad data.
 
-### 1_patient_record.txt
+## 1_patient_record.txt
 
 Going with the **assumption** that the data is intended for public records and statistical analysis, the table below represent my choices.
 
@@ -25,16 +23,47 @@ Going with the **assumption** that the data is intended for public records and s
 | Medicine & Dosage  | Keep                          | Good for treatment-related analysis                                           |
 | Insurance provider | Keep                          | Insurance statistics                                                          |
 
-#### Anonymization methods
-- **Presidio**: Unreliable. Incorrect classification of a US number as a UK number. Anonymized breaklines and abbreviations due to the analyzer incorrectly including them.
+### Anonymization methods
+- **Presidio**: Unreliable for the **full document**. Incorrect classification of a US number as a UK number. Anonymized breaklines and abbreviations due to the analyzer incorrectly including them.
 [See output here](./mask_unstructured.ipynb#inspect-anonymizer-output)
-- **Regex**: 
+  - Test Presidio on masking requiring context-based detection.
+
+- **Format and label-based detection; Regex**: Parts of the document contain entries detectable through labels and predictable formats. Considering a **hybrid** masking approach.
+
+### Regex Solutions
+| Detects     | Regex Pattern              | Regex Explanation                                                                   |
+| ----------- | -------------------------- | ----------------------------------------------------------------------------------- |
+| SSN         | `\b\d{3}-\d{2}-\d{4}\b`    | `\b` creates a word boundary for exact format matches, `\d{n}` to match n digits    |
+| DOB         | `\b\d{2}/\d{2}/\d{4}\b`    | Forward-slash `/` matches the normal symbol, see above entry for remaining patterns |
+| Phone       | `\b\d{3}-\d{3}-\d{4}\b`    | Same as first entry explanation                                                     |
+| MRN         | `(?<=MRN: )\d{8}\b`        | `(?<=...)` is a Positive Lookbehind, e.g. in this case, it checks if `MRN: ` is before the 8 digits while only capturing the digits |
+| IPN         | `(?<=#)[A-Z]{2}-\d{8}\b`   | `[A-Z]{2}` matches exactly two uppercase letters between A-Z                        |
+| Patient     | `(?<=Patient: ).+`         | `.+` matches one or more consecutive `any` characters                               |
+| Address     | `(?<=Address: ).+?(?=,)`   | `(?=...)` is a Positive LookAhead; requires a comma after match while excluding it, `.+?` matches as few characters as possible to ensure a stop on the first comma |
+| Postal Code | `(?<=[A-Z]{2} )\d{5}\b`       | No new concepts |
+| Visit Date  | `(?<=Visit date: ).+ \d{4}\b` | No new concepts |
 
 ---
 
-## Strukturerad data
+### Presidio Attempts Using Entities
 
-### Tag bort
+[Source](https://presidio.dataprivacystack.org/supported_entities/)
+
+**Goal**: Detect the name of the doctor and hospital.
+
+**Useful entities**:
+- `PERSON`
+- `LOCATION` or `ORG`
+
+**Result**: Partial. Doctor name was successfully identified, however, presidio cannot detect the hospital and still includes breaklines and abbreviations in its analyzer. [See output here](./mask_unstructured.ipynb#test-with-specified-entities)
+
+**Potential next steps**: Use the regex solution to create a partially anonymized document, then run that document through presidio.
+
+---
+
+# Structured Data (to be revised)
+
+## Anonymize
 - employee_id
 - first_name
 - last_name
@@ -46,7 +75,7 @@ Going with the **assumption** that the data is intended for public records and s
 - bank_account
 - Unnamed: 19
 
-### Ha kvar
+## Keep
 - gender
 - date_of_birth (Optional: Konvertera till DATETIME -> räkna ut ålder -> konvertera till INT)
 - city
