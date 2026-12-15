@@ -1,5 +1,10 @@
 # Unstructured Data
 
+## ToDo:
+
+- Look into: [KB/Bert](https://huggingface.co/KB/bert-base-swedish-cased) for Swedish anonymization.
+- Presidio customization.
+
 ## 1_patient_record.txt
 
 Going with the **assumption** that the data is intended for public records and statistical analysis, the table below represent my choices.
@@ -79,6 +84,7 @@ Going with the **assumption** that the data is intended for public records and s
 - city
 - department
 - job_title
-- (hire_date)
+- hire_date (generalize to years and count as years of experience, using years and month to calculate)
 - employment_type
 - monthly_salary_sek
+
