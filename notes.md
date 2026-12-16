@@ -17,7 +17,7 @@ Going with the **assumption** that the data is intended for public records and s
 | Phone              | Anonymize                     | Can be used to identify the patient                                           |
 | Doctor's name      | Anonymize                     | Could indirectly help identifying the patient                                 |
 | I. Policy Number   | Anonymize                     | Link between patient and insurance record                                     |
-| Hospital Name      | Anonymize                     | Could help trace the patient                                                  |
+| Hospital Name      | Keep                          | Useful for statistics                                                         |
 | DOB                | Generalize to year            | Year kept for future statistics while reducing risk of patient identification |
 | Address            | Generalize to city and state  | Generalized to avoid precise location                                         |
 | Visit date         | Generalize to year            | Full date adds risks of traceability                                          |
@@ -43,8 +43,26 @@ Going with the **assumption** that the data is intended for public records and s
 | IPN         | `(?<=#)[A-Z]{2}-\d{8}\b`   | `[A-Z]{2}` matches exactly two uppercase letters between A-Z                        |
 | Patient     | `(?<=Patient: ).+`         | `.+` matches one or more consecutive `any` characters                               |
 | Address     | `(?<=Address: ).+?(?=,)`   | `(?=...)` is a Positive LookAhead; requires a comma after match while excluding it, `.+?` matches as few characters as possible to ensure a stop on the first comma |
-| Postal Code | `(?<=[A-Z]{2} )\d{5}\b`       | No new concepts |
+| Postal Code | `(?<=[A-Za-z]{2} )\d{5}\b`       | `a-z` matches lowercase letters |
 | Visit Date  | `(?<=Visit date: ).+ \d{4}\b` | No new concepts |
+
+## 3_mail_sv.txt
+
+Testing with BERT revealed misses on the following:
+- Personal number
+- Phone number (last 2 digits)
+- Email (only detected last name)
+- Card number, including exp date
+
+### Regex Solutions
+
+| Detects     | Regex Pattern                                       | Known limitations |
+| ----------- | --------------------------------------------------- | ----------------- |
+| Personnr    | `\b\d{6}-\d{4}\b`                                   |                   |
+| Phone no.   | `\b\d{3}-\d{3} \d{2} \d{2}\b`                       |                   |
+| Email       | `\b[A-Za-z0-9_.+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b` | Fails on malformed emails |
+| Card no.    | `\b\d{4}[ -]?\d{4}[ -]?\d{4}[ -]?\d{4}\b`           |                   |
+| Exp. date   | `\b\d{2}/\d{2}\b`                                   | Also matches full dates like `2015/03/19`    |
 
 ---
 

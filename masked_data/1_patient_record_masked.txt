@@ -1,0 +1,14 @@
+PATIENT NOTE - CONFIDENTIAL
+
+Patient: [REDACTED]
+DOB: [REDACTED]
+SSN: [REDACTED]
+MRN: [REDACTED]
+Phone: [REDACTED]
+Address: [REDACTED], Boston, MA [REDACTED]
+
+Visit date: [REDACTED]
+Dr. <REDACTED> examined Mr. <REDACTED> for persistent chest pain.
+History of hypertension, prescribed Lisinopril 10mg.
+Insurance: BlueCross policy #[REDACTED].
+Follow-up scheduled with Dr. <REDACTED> at Massachusetts General Hospital.
