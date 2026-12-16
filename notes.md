@@ -66,7 +66,7 @@ Going with the **assumption** that the data is intended for public records and s
 
 # Structured Data (to be revised)
 
-## Anonymize
+## Anonymize/Exclude
 - employee_id
 - first_name
 - last_name
@@ -80,11 +80,11 @@ Going with the **assumption** that the data is intended for public records and s
 
 ## Keep
 - gender
-- date_of_birth (Optional: Konvertera till DATETIME -> räkna ut ålder -> konvertera till INT)
+- date_of_birth (Optional: convert to TIMESTAMP -> calculate age -> convert to INT)
 - city
 - department
 - job_title
-- hire_date (generalize to years and count as years of experience, using years and month to calculate)
+- hire_date (generalize to years and count as years of experience)
 - employment_type
 - monthly_salary_sek
 
