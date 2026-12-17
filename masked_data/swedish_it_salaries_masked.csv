@@ -1,0 +1,201 @@
+,city,department,job_title,gender,age,years_of_experience,employment_type,monthly_salary_sek
+0,Gothenburg,Finance,Junior Payroll Specialist,Female,58,21,Permanent,49400
+1,Gothenburg,HR,HR Coordinator,Male,24,0,Permanent,43100
+2,Gothenburg,IT,Senior Software Engineer,Male,37,16,Consultant,66600
+3,Gothenburg,IT,Junior Product Manager,Male,25,0,Permanent,60600
+4,Gothenburg,IT,Software Engineer,Female,45,14,Permanent,47600
+5,Gothenburg,IT,Junior Cloud Architect,Female,27,0,Permanent,77200
+6,Gothenburg,IT,Lead Cloud Architect,Male,58,21,Consultant,83400
+7,Gothenburg,IT,Junior Cybersecurity Analyst,Male,41,17,Permanent,56200
+8,Gothenburg,Management,Lead Department Manager,Male,49,4,Part-time,88800
+9,Gothenburg,Management,Department Manager,Female,28,5,Permanent,91500
+10,Gothenburg,Marketing,Lead SEO Specialist,Female,36,7,Permanent,52200
+11,Gothenburg,Marketing,Lead Content Specialist,Female,55,0,Permanent,45100
+12,Gothenburg,Marketing,Junior SEO Specialist,Male,47,3,Fixed-term,57400
+13,Gothenburg,Sales,Lead Sales Representative,Male,34,6,Permanent,43600
+14,Gothenburg,Sales,Sales Representative,Male,62,15,Permanent,49400
+15,Helsingborg,Finance,Controller,Male,28,3,Permanent,72600
+16,Helsingborg,Finance,Controller,Male,54,17,Permanent,68700
+17,Helsingborg,Finance,Financial Analyst,Male,32,3,Consultant,62400
+18,Helsingborg,Finance,Finance Manager,Female,23,1,Part-time,81000
+19,Helsingborg,HR,People Operations Specialist,Male,36,10,Permanent,54300
+20,Helsingborg,IT,Junior Product Manager,Male,35,9,Permanent,87400
+21,Helsingborg,IT,Product Manager,Female,61,18,Part-time,62600
+22,Helsingborg,IT,Lead Data Engineer,Female,59,7,Permanent,75700
+23,Helsingborg,IT,Data Engineer,Female,53,14,Permanent,73500
+24,Helsingborg,IT,Product Manager,Male,63,16,Permanent,79600
+25,Helsingborg,IT,Junior DevOps Engineer,Female,60,21,Permanent,64100
+26,Helsingborg,IT,Product Manager,Female,48,15,Permanent,82000
+27,Helsingborg,Management,Junior Department Manager,Male,61,16,Consultant,78500
+28,Helsingborg,Management,Department Manager,Female,61,12,Fixed-term,90900
+29,Helsingborg,Management,Project Manager,Male,25,3,Permanent,61200
+30,Helsingborg,Marketing,Content Specialist,Male,52,10,Permanent,43500
+31,Helsingborg,Marketing,Lead Digital Marketing Manager,Male,31,2,Permanent,53800
+32,Helsingborg,Marketing,Junior Content Specialist,Female,57,17,Permanent,50500
+33,Helsingborg,Sales,Lead Key Account Manager,Male,45,20,Consultant,80600
+34,Helsingborg,Sales,Senior Account Executive,Male,28,0,Permanent,81600
+35,Helsingborg,Sales,Key Account Manager,Female,65,21,Fixed-term,77100
+36,Jonkoping,Finance,Lead Financial Analyst,Male,33,9,Permanent,62800
+37,Jonkoping,Finance,Accounts Payable Specialist,Female,52,20,Permanent,41400
+38,Jonkoping,Finance,Junior Payroll Specialist,Female,47,17,Permanent,54100
+39,Jonkoping,Finance,Junior Accounts Payable Specialist,Male,23,2,Part-time,45800
+40,Jonkoping,HR,Recruiter,Male,62,6,Permanent,51800
+41,Jonkoping,IT,Software Engineer,Male,42,10,Permanent,45800
+42,Jonkoping,IT,Senior Software Engineer,Male,62,19,Permanent,70400
+43,Jonkoping,IT,Senior Software Engineer,Male,34,1,Permanent,82400
+44,Jonkoping,IT,Cybersecurity Analyst,Female,33,0,Permanent,60600
+45,Jonkoping,IT,DevOps Engineer,Female,25,0,Permanent,70000
+46,Jonkoping,Management,Team Lead,Male,52,12,Permanent,69700
+47,Jonkoping,Sales,Junior Key Account Manager,Male,23,0,Permanent,60700
+48,Jonkoping,Sales,Lead Account Executive,Female,25,3,Permanent,45100
+49,Jonkoping,Sales,Junior Sales Development Representative,Female,63,3,Permanent,42500
+50,Linkoping,Finance,Junior Controller,Female,66,18,Permanent,80500
+51,Linkoping,Finance,Junior Controller,Male,64,7,Permanent,67000
+52,Linkoping,HR,HR Business Partner,Male,27,2,Permanent,61200
+53,Linkoping,IT,Product Manager,Female,48,18,Permanent,80000
+54,Linkoping,IT,Cloud Architect,Female,23,0,Permanent,91800
+55,Linkoping,IT,Cloud Architect,Male,55,13,Permanent,78400
+56,Linkoping,IT,Junior Software Engineer,Female,52,17,Permanent,52600
+57,Linkoping,IT,Lead Software Engineer,Male,60,19,Permanent,71700
+58,Linkoping,Management,Team Lead,Female,38,2,Fixed-term,73300
+59,Linkoping,Management,Operations Manager,Female,23,2,Permanent,71800
+60,Linkoping,Management,Department Manager,Female,45,16,Permanent,84600
+61,Linkoping,Marketing,Marketing Coordinator,Male,41,5,Permanent,46200
+62,Linkoping,Marketing,Brand Strategist,Female,34,2,Permanent,57600
+63,Linkoping,Marketing,SEO Specialist,Male,39,9,Permanent,56400
+64,Linkoping,Sales,Sales Representative,Female,37,1,Permanent,52400
+65,Linkoping,Sales,Senior Account Executive,Female,52,21,Fixed-term,70300
+66,Linkoping,Sales,Junior Sales Development Representative,Female,59,13,Permanent,39900
+67,Linkoping,Sales,Lead Sales Representative,Male,47,15,Permanent,54200
+68,Linkoping,Sales,Senior Account Executive,Female,40,4,Permanent,78300
+69,Linkoping,Sales,Senior Account Executive,Male,55,13,Permanent,75600
+70,Linkoping,Sales,Account Executive,Male,33,6,Fixed-term,57100
+71,Lund,Finance,Payroll Specialist,Male,32,6,Permanent,46600
+72,Lund,Finance,Controller,Female,54,13,Permanent,81500
+73,Lund,Finance,Financial Analyst,Male,66,1,Consultant,51900
+74,Lund,Finance,Accounts Payable Specialist,Male,55,16,Permanent,43100
+75,Lund,Finance,Accounts Payable Specialist,Male,43,6,Permanent,40900
+76,Lund,HR,Junior HR Coordinator,Female,40,2,Permanent,43300
+77,Lund,HR,Recruiter,Female,34,8,Permanent,49300
+78,Lund,IT,Cloud Architect,Female,25,5,Consultant,85600
+79,Lund,IT,IT Support Specialist,Male,24,4,Permanent,46600
+80,Lund,IT,DevOps Engineer,Male,31,10,Fixed-term,58000
+81,Lund,Management,Junior Project Manager,Female,27,6,Fixed-term,67300
+82,Lund,Management,Director,Male,33,10,Permanent,96600
+83,Lund,Marketing,Marketing Coordinator,Male,42,17,Part-time,45300
+84,Lund,Marketing,Junior Digital Marketing Manager,Female,39,6,Permanent,54400
+85,Lund,Marketing,SEO Specialist,Female,63,21,Permanent,58000
+86,Lund,Sales,Key Account Manager,Female,46,12,Permanent,76000
+87,Lund,Sales,Lead Sales Representative,Female,42,0,Part-time,42700
+88,Lund,Sales,Sales Development Representative,Male,36,13,Permanent,42500
+89,Malmo,Finance,Controller,Female,57,3,Permanent,73600
+90,Malmo,Finance,Financial Analyst,Male,53,4,Consultant,64100
+91,Malmo,Finance,Payroll Specialist,Female,27,4,Permanent,47800
+92,Malmo,HR,People Operations Specialist,Female,61,2,Fixed-term,49700
+93,Malmo,HR,Junior People Operations Specialist,Male,33,3,Permanent,52900
+94,Malmo,IT,Data Engineer,Male,53,8,Permanent,70800
+95,Malmo,IT,Senior Software Engineer,Female,59,17,Permanent,67800
+96,Malmo,IT,Cloud Architect,Male,41,9,Permanent,94000
+97,Malmo,IT,Junior Cybersecurity Analyst,Female,57,15,Permanent,75700
+98,Malmo,IT,Software Engineer,Male,24,0,Permanent,49000
+99,Malmo,IT,Junior Cybersecurity Analyst,Female,23,1,Fixed-term,76700
+100,Malmo,IT,Senior Software Engineer,Female,58,12,Permanent,82300
+101,Malmo,Management,Director,Female,25,0,Permanent,90700
+102,Malmo,Management,Director,Male,57,17,Permanent,85400
+103,Malmo,Marketing,Digital Marketing Manager,Female,56,20,Permanent,61600
+104,Malmo,Sales,Junior Account Executive,Female,37,1,Permanent,58600
+105,Norrkoping,Finance,Controller,Female,47,0,Permanent,74000
+106,Norrkoping,HR,Junior People Operations Specialist,Female,48,17,Permanent,55600
+107,Norrkoping,IT,Senior Software Engineer,Female,65,11,Fixed-term,62600
+108,Norrkoping,IT,Junior DevOps Engineer,Female,37,11,Permanent,80900
+109,Norrkoping,IT,Product Manager,Female,37,6,Fixed-term,67100
+110,Norrkoping,IT,Data Engineer,Male,58,12,Permanent,62900
+111,Norrkoping,IT,Product Manager,Male,33,3,Permanent,68300
+112,Norrkoping,IT,Product Manager,Female,35,5,Permanent,60000
+113,Norrkoping,IT,Software Engineer,Male,28,7,Permanent,58300
+114,Norrkoping,IT,Cloud Architect,Female,54,7,Permanent,88000
+115,Norrkoping,Management,Operations Manager,Female,41,10,Permanent,69600
+116,Norrkoping,Management,Department Manager,Male,34,10,Permanent,71900
+117,Norrkoping,Marketing,Content Specialist,Male,35,2,Permanent,52100
+118,Norrkoping,Sales,Key Account Manager,Male,37,13,Permanent,81300
+119,Norrkoping,Sales,Junior Sales Development Representative,Male,58,8,Permanent,44000
+120,Norrkoping,Sales,Junior Key Account Manager,Female,59,9,Permanent,63500
+121,Norrkoping,Sales,Senior Account Executive,Male,47,14,Permanent,63700
+122,Norrkoping,Sales,Account Executive,Female,33,9,Fixed-term,54200
+123,Orebro,IT,Cybersecurity Analyst,Female,55,17,Permanent,70200
+124,Orebro,IT,Lead Product Manager,Male,25,0,Consultant,77900
+125,Orebro,IT,Software Engineer,Female,45,0,Permanent,65000
+126,Orebro,IT,Product Manager,Female,55,4,Part-time,68500
+127,Orebro,Management,Operations Manager,Female,31,10,Permanent,72400
+128,Orebro,Management,Operations Manager,Male,44,19,Fixed-term,67500
+129,Orebro,Marketing,Marketing Coordinator,Male,49,20,Permanent,39600
+130,Orebro,Marketing,Content Specialist,Female,23,0,Permanent,51100
+131,Orebro,Sales,Key Account Manager,Female,40,5,Fixed-term,55100
+132,Orebro,Sales,Account Executive,Female,57,3,Permanent,66300
+133,Orebro,Sales,Key Account Manager,Male,34,3,Permanent,60700
+134,Orebro,Sales,Sales Representative,Female,34,5,Permanent,42200
+135,Orebro,Sales,Account Executive,Male,26,4,Permanent,45000
+136,Orebro,Sales,Key Account Manager,Male,51,19,Permanent,74800
+137,Orebro,Sales,Account Executive,Female,65,17,Permanent,52800
+138,Orebro,Sales,Sales Development Representative,Female,35,0,Permanent,49400
+139,Stockholm,Finance,Payroll Specialist,Female,32,1,Permanent,54400
+140,Stockholm,HR,Lead HR Business Partner,Female,48,9,Consultant,57400
+141,Stockholm,HR,HR Business Partner,Female,47,16,Permanent,54100
+142,Stockholm,IT,Product Manager,Female,43,19,Permanent,63500
+143,Stockholm,IT,IT Support Specialist,Male,44,2,Permanent,57000
+144,Stockholm,IT,Senior Software Engineer,Female,24,1,Permanent,73400
+145,Stockholm,IT,Data Engineer,Female,27,0,Consultant,72500
+146,Stockholm,IT,IT Support Specialist,Male,57,10,Permanent,47700
+147,Stockholm,IT,Product Manager,Male,63,15,Permanent,66500
+148,Stockholm,IT,Product Manager,Male,51,1,Permanent,82700
+149,Stockholm,IT,Product Manager,Female,23,2,Permanent,63800
+150,Stockholm,IT,Data Engineer,Female,56,16,Permanent,67000
+151,Stockholm,IT,Data Engineer,Male,23,3,Permanent,68200
+152,Stockholm,IT,DevOps Engineer,Female,30,0,Permanent,58900
+153,Stockholm,Management,Operations Manager,Female,62,17,Permanent,84500
+154,Stockholm,Sales,Sales Development Representative,Male,44,4,Fixed-term,40500
+155,Stockholm,Sales,Lead Account Executive,Female,43,11,Permanent,54300
+156,Stockholm,Sales,Senior Account Executive,Female,46,6,Consultant,80300
+157,Stockholm,Sales,Lead Sales Representative,Male,33,4,Permanent,38000
+158,Stockholm,Sales,Key Account Manager,Male,59,21,Permanent,63900
+159,Stockholm,Sales,Sales Representative,Male,51,17,Permanent,51900
+160,Umea,Finance,Financial Analyst,Female,24,3,Permanent,61800
+161,Umea,HR,Recruiter,Male,64,2,Permanent,50000
+162,Umea,IT,IT Support Specialist,Female,34,7,Part-time,57200
+163,Umea,IT,Cloud Architect,Male,29,1,Fixed-term,77000
+164,Umea,IT,Lead IT Support Specialist,Female,48,16,Permanent,45900
+165,Umea,IT,Senior Software Engineer,Male,26,5,Permanent,73800
+166,Umea,IT,Cybersecurity Analyst,Male,42,7,Consultant,76600
+167,Umea,IT,Product Manager,Female,44,5,Permanent,72500
+168,Umea,IT,Software Engineer,Female,51,9,Permanent,69500
+169,Umea,Management,Junior Department Manager,Male,49,8,Permanent,81000
+170,Umea,Sales,Senior Account Executive,Male,27,6,Permanent,82200
+171,Umea,Sales,Sales Development Representative,Male,65,19,Permanent,40200
+172,Umea,Sales,Key Account Manager,Female,44,9,Permanent,62400
+173,Umea,Sales,Account Executive,Male,58,18,Fixed-term,72300
+174,Umea,Sales,Sales Development Representative,Male,55,11,Consultant,39300
+175,Umea,Sales,Senior Account Executive,Male,47,12,Permanent,63100
+176,Umea,Sales,Key Account Manager,Male,51,3,Permanent,60200
+177,Uppsala,Finance,Payroll Specialist,Female,30,6,Permanent,53000
+178,Uppsala,Finance,Accounts Payable Specialist,Male,24,2,Consultant,48100
+179,Uppsala,Finance,Finance Manager,Male,56,7,Permanent,79300
+180,Uppsala,HR,HR Business Partner,Male,31,8,Permanent,61100
+181,Uppsala,HR,Junior HR Coordinator,Female,34,0,Permanent,44400
+182,Uppsala,IT,Data Engineer,Male,24,1,Permanent,62500
+183,Uppsala,IT,Software Engineer,Female,59,10,Fixed-term,54700
+184,Uppsala,IT,IT Support Specialist,Male,28,6,Fixed-term,45200
+185,Uppsala,IT,Cybersecurity Analyst,Male,48,3,Permanent,73100
+186,Uppsala,Sales,Senior Account Executive,Female,50,10,Permanent,71500
+187,Vasteras,Finance,Finance Manager,Female,58,12,Fixed-term,77300
+188,Vasteras,Finance,Financial Analyst,Female,36,4,Permanent,50500
+189,Vasteras,IT,Data Engineer,Male,62,11,Permanent,59100
+190,Vasteras,IT,Data Engineer,Male,52,14,Permanent,81200
+191,Vasteras,IT,DevOps Engineer,Female,47,15,Permanent,66200
+192,Vasteras,IT,IT Support Specialist,Male,44,17,Permanent,51400
+193,Vasteras,IT,DevOps Engineer,Female,23,2,Permanent,72700
+194,Vasteras,IT,Cloud Architect,Male,27,0,Permanent,77700
+195,Vasteras,IT,IT Support Specialist,Male,27,3,Fixed-term,51700
+196,Vasteras,IT,Software Engineer,Male,51,9,Permanent,70900
+197,Vasteras,Management,Lead Project Manager,Male,50,0,Permanent,56700
+198,Vasteras,Sales,Senior Account Executive,Male,46,8,Permanent,60700
+199,Vasteras,Sales,Sales Development Representative,Male,61,7,Consultant,45200
