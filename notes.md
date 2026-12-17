@@ -46,6 +46,25 @@ Going with the **assumption** that the data is intended for public records and s
 | Postal Code | `(?<=[A-Za-z]{2} )\d{5}\b`       | `a-z` matches lowercase letters |
 | Visit Date  | `(?<=Visit date: ).+ \d{4}\b` | No new concepts |
 
+---
+
+## 2_mail_en.txt
+
+Presidio worked significantly better here, although it missed the following:
+- Street address
+- State + postal number
+- The visa ending 4 digits
+
+### Applying Regex
+
+| Matches       | Pattern                         |
+| ------------- | ------------------------------- |
+| Street        | `\b\d+(?: \w+){2,}(?=,)`        |
+| Postal Code   | Reusing pattern from first file |
+| Last 4 digits | `(?<=ending in )\d{4}\b`        |
+
+---
+
 ## 3_mail_sv.txt
 
 Testing with BERT revealed misses on the following:
